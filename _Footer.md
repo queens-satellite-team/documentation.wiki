@@ -1,5 +1,13 @@
 # Meeting Notes
 
 
+# Issue Boards
 
-# Documentation
+
+# Electrical Equipment Documentation
+
+
+# Best Practices
+
+
+# Miscellaneous
