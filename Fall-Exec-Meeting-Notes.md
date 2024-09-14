@@ -27,5 +27,5 @@
 
 
 ## Action Items
-[ ] Subsystem budgets
-[ ] QSAT Day Powerpoint
+- Subsystem budgets
+- QSAT Day Powerpoint
