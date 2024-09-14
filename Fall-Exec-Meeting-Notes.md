@@ -29,3 +29,6 @@
 ## Action Items
 - Subsystem budgets
 - QSAT Day Powerpoint
+
+- Reach out to other space design teams and QSC
+- More discussions about how this will work logistically
