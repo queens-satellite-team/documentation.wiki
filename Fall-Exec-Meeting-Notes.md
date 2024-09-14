@@ -1,4 +1,4 @@
-# Saturday, September 21st 2024 @11am: First QSAT Exec Meeting!
+# Saturday, September 14th 2024 @11am: First QSAT Exec Meeting!
 
 ## Attendees: 
 
