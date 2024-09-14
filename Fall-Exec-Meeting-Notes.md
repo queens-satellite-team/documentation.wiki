@@ -30,5 +30,5 @@
 - Subsystem budgets
 - QSAT Day Powerpoint
 
-- Reach out to other space design teams and QSC
+- Reach out to other space design teams, QSC, Team Alumni
 - More discussions about how this will work logistically
