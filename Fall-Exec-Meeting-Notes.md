@@ -20,6 +20,9 @@
         - solar panel assembly (soldering for spacecraft)
         - structural/thermal modelling & analysis
         - radiation testing of components
+- QSET Info Night
+    - Thursday at 5pm in Stirling Hall 301A
+    - [Link to QSET Info Night Presentation](https://queensuca.sharepoint.com/:p:/r/sites/FEAS-QSET/Shared%20Documents/Operations/Outreach/2024-2025/QSET_info_night_2024.pptx?d=w6cd1452069e64ad18296f126a155a8ba&csf=1&web=1&e=A47mjI)
 
 ## Decisions Made
 - Should the exec meeting notes be stored here?
