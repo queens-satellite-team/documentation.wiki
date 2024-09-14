@@ -23,7 +23,7 @@
 
 ## Decisions Made
 - Should the exec meeting notes be stored here?
-- Who wants to help with QSAT Day prep?
+- Who wants to help with QSAT Day prep? Katherine, 
 
 
 ## Action Items
