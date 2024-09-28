@@ -4,6 +4,9 @@
 
 ## Agenda
 - How did everyone's first meetings go? Does the scheduled time work?
+   - Reach out to people who may not be receiving notifications
+   - ADCS meetings could be moved to Thursdays - 6pm maybe
+   - EPS meetings might need to be changed
 - Flat Sat Discussion
     - Need to review/develop functional requirements
     - Create Block Diagram of System
