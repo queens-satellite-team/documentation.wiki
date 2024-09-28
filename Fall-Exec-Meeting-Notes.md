@@ -18,6 +18,8 @@
 ## Action Items
 - Reach out to other space design teams, QSC, Team Alumni
 - More discussions about how this will work logistically
+- Reach out to UofT to have a meeting about multi-spectral camera
+- 
 
 
 # Saturday, September 14th 2024 @11am: First QSAT Exec Meeting!
