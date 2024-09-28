@@ -1,6 +1,25 @@
-# Saturday, September 14th 2024 @11am: First QSAT Exec Meeting!
+# Saturday, September 27th 2024 @11am: The Beginning
 
 ## Attendees: 
+
+## Agenda
+- How did everyone's first meetings go? Does the scheduled time work?
+- Flat Sat Discussion
+    - Need to review/develop functional requirements
+    - Create Block Diagram of System
+
+
+## Decisions Made
+
+
+## Action Items
+- Reach out to other space design teams, QSC, Team Alumni
+- More discussions about how this will work logistically
+
+
+# Saturday, September 14th 2024 @11am: First QSAT Exec Meeting!
+
+## Attendees: Jill, Matthew, Katherine, Ethan, James, Kayla, Lily, Ben, Jax
 
 ## Agenda
 - Budgets:
