@@ -1,3 +1,23 @@
+# Saturday, October 3rd 2024 @11am: 
+
+## Attendees: 
+
+## Agenda
+- Go over Info doc and timeline
+- Thoughts on Space Society/Alliance 
+    - Newsletter
+    - Teams Group?
+- Cubics Application Meetings starting soon
+- Any suggestions on different workshops?
+
+
+## Decisions Made
+
+
+## Action Items
+- Reach out to UofT to have a meeting about multi-spectral camera
+
+
 # Saturday, September 27th 2024 @11am: The Beginning
 
 ## Attendees: 
