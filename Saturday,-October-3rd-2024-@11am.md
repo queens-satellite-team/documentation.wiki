@@ -6,7 +6,7 @@
     - Get input from the people (you)
     - Want alumni involved
     - Newsletters
-    - Platform for people to ask questions to advisors and alumno
+    - Platform for people to ask questions to advisors and alumni
     - Involve QRET, QSC, other space/physics people
 - Cubics Application Meetings starting soon
 - Comms Amateur Radio Workshop is fantastic! Any suggestions on other workshops that would be useful?
